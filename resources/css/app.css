@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../../node_modules/flowbite";
+
+@theme {
+    --font-sans: 'Poppins', sans-serif;
+    --font-display: 'Montserrat', sans-serif;
+
+    /* Borju Brand Colors */
+    --color-borju-900: #5C0A0A;
+    --color-borju-800: #8B1A1A;
+    --color-borju-700: #A91E1E;
+    --color-borju-600: #C0392B;
+    --color-borju-500: #E74C3C;
+    --color-borju-400: #E8783A;
+    --color-borju-300: #E8A882;
+    --color-borju-200: #F5D5C0;
+    --color-borju-100: #FDF0E8;
+    --color-borju-50:  #FFFAF7;
+}
